@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461382.725208333
+2461382.7339699073
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461382.725208333
+2461382.7339699073
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-129
+128
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{B51E7485-C509-42C2-9271-DBAC3D92E853}
+{234DFB34-6827-45CB-B508-295EC28070DD}
   9
 $VERSIONGUID
   2
-{79DB2B83-F1A3-4425-ABD8-0772E03CB791}
+{F7B89BA9-D0CE-49B3-AC1D-1DD922AE0D64}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -3335,7 +3335,7 @@ ACAD
   0
 APPID
   5
-126
+125
 330
 3
 100
@@ -3349,7 +3349,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-127
+126
 330
 3
 100
@@ -5293,7 +5293,7 @@ _CLOSEDBLANK
   0
 BLOCK_RECORD
   5
-D8
+D7
 330
 9
 100
@@ -5313,7 +5313,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-E7
+E6
 330
 9
 100
@@ -5333,7 +5333,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-F6
+F5
 330
 9
 100
@@ -5353,7 +5353,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-107
+106
 330
 9
 100
@@ -5373,7 +5373,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-116
+115
 330
 9
 100
@@ -5693,9 +5693,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-D9
-330
 D8
+330
+D7
 100
 AcDbEntity
   8
@@ -5719,9 +5719,9 @@ AcDbBlockBegin
   0
 LINE
   5
-DB
+DA
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5745,9 +5745,9 @@ AcDbLine
   0
 LINE
   5
-DC
+DB
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5771,9 +5771,9 @@ AcDbLine
   0
 INSERT
   5
-DD
+DC
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5799,9 +5799,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-DF
+DE
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5825,9 +5825,9 @@ _CLOSEDFILLED
   0
 LINE
   5
-E1
+E0
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5851,9 +5851,9 @@ AcDbLine
   0
 MTEXT
   5
-E2
+E1
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5879,9 +5879,9 @@ GOST
   0
 POINT
   5
-E3
+E2
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5897,9 +5897,9 @@ AcDbPoint
   0
 POINT
   5
-E4
+E3
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5915,9 +5915,9 @@ AcDbPoint
   0
 POINT
   5
-E5
+E4
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5933,9 +5933,9 @@ AcDbPoint
   0
 ENDBLK
   5
-DA
+D9
 330
-D8
+D7
 100
 AcDbEntity
   8
@@ -5945,9 +5945,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-E8
-330
 E7
+330
+E6
 100
 AcDbEntity
   8
@@ -5971,9 +5971,9 @@ AcDbBlockBegin
   0
 LINE
   5
-EA
+E9
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -5997,9 +5997,9 @@ AcDbLine
   0
 LINE
   5
-EB
+EA
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6023,9 +6023,9 @@ AcDbLine
   0
 INSERT
   5
-EC
+EB
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6051,9 +6051,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-EE
+ED
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6079,9 +6079,9 @@ _CLOSEDFILLED
   0
 LINE
   5
-F0
+EF
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6105,9 +6105,9 @@ AcDbLine
   0
 MTEXT
   5
-F1
+F0
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6135,9 +6135,9 @@ GOST
   0
 POINT
   5
-F2
+F1
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6153,9 +6153,9 @@ AcDbPoint
   0
 POINT
   5
-F3
+F2
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6171,9 +6171,9 @@ AcDbPoint
   0
 POINT
   5
-F4
+F3
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6189,9 +6189,9 @@ AcDbPoint
   0
 ENDBLK
   5
-E9
+E8
 330
-E7
+E6
 100
 AcDbEntity
   8
@@ -6201,9 +6201,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-F7
-330
 F6
+330
+F5
 100
 AcDbEntity
   8
@@ -6227,9 +6227,9 @@ AcDbBlockBegin
   0
 LINE
   5
-F9
+F8
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6253,9 +6253,9 @@ AcDbLine
   0
 LINE
   5
-FA
+F9
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6279,9 +6279,9 @@ AcDbLine
   0
 INSERT
   5
-FB
+FA
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6305,9 +6305,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-FD
+FC
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6333,9 +6333,9 @@ _CLOSEDFILLED
   0
 LINE
   5
-FF
+FE
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6359,9 +6359,9 @@ AcDbLine
   0
 LINE
   5
-100
+FF
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6385,9 +6385,9 @@ AcDbLine
   0
 LINE
   5
-101
+100
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6411,9 +6411,9 @@ AcDbLine
   0
 MTEXT
   5
-102
+101
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6439,9 +6439,9 @@ GOST
   0
 POINT
   5
-103
+102
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6457,9 +6457,9 @@ AcDbPoint
   0
 POINT
   5
-104
+103
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6475,9 +6475,9 @@ AcDbPoint
   0
 POINT
   5
-105
+104
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6493,9 +6493,9 @@ AcDbPoint
   0
 ENDBLK
   5
-F8
+F7
 330
-F6
+F5
 100
 AcDbEntity
   8
@@ -6505,9 +6505,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-108
-330
 107
+330
+106
 100
 AcDbEntity
   8
@@ -6531,9 +6531,9 @@ AcDbBlockBegin
   0
 LINE
   5
-10A
+109
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6557,9 +6557,9 @@ AcDbLine
   0
 LINE
   5
-10B
+10A
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6583,9 +6583,9 @@ AcDbLine
   0
 INSERT
   5
-10C
+10B
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6611,9 +6611,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-10E
+10D
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6637,9 +6637,9 @@ _CLOSEDFILLED
   0
 LINE
   5
-110
+10F
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6663,9 +6663,9 @@ AcDbLine
   0
 MTEXT
   5
-111
+110
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6691,9 +6691,9 @@ GOST
   0
 POINT
   5
-112
+111
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6709,9 +6709,9 @@ AcDbPoint
   0
 POINT
   5
-113
+112
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6727,9 +6727,9 @@ AcDbPoint
   0
 POINT
   5
-114
+113
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6745,9 +6745,9 @@ AcDbPoint
   0
 ENDBLK
   5
-109
+108
 330
-107
+106
 100
 AcDbEntity
   8
@@ -6757,9 +6757,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-117
-330
 116
+330
+115
 100
 AcDbEntity
   8
@@ -6783,9 +6783,9 @@ AcDbBlockBegin
   0
 LINE
   5
-119
+118
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6809,9 +6809,9 @@ AcDbLine
   0
 LINE
   5
-11A
+119
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6835,9 +6835,9 @@ AcDbLine
   0
 INSERT
   5
-11B
+11A
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6863,9 +6863,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-11D
+11C
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6891,9 +6891,9 @@ _CLOSEDFILLED
   0
 MTEXT
   5
-11F
+11E
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6921,9 +6921,9 @@ GOST
   0
 ARC
   5
-120
+11F
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6949,9 +6949,9 @@ AcDbArc
   0
 POINT
   5
-121
+120
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6967,9 +6967,9 @@ AcDbPoint
   0
 POINT
   5
-122
+121
 330
-116
+115
 100
 AcDbEntity
   8
@@ -6985,9 +6985,9 @@ AcDbPoint
   0
 POINT
   5
-123
+122
 330
-116
+115
 100
 AcDbEntity
   8
@@ -7003,9 +7003,9 @@ AcDbPoint
   0
 POINT
   5
-124
+123
 330
-116
+115
 100
 AcDbEntity
   8
@@ -7021,9 +7021,9 @@ AcDbPoint
   0
 POINT
   5
-125
+124
 330
-116
+115
 100
 AcDbEntity
   8
@@ -7039,9 +7039,9 @@ AcDbPoint
   0
 ENDBLK
   5
-118
+117
 330
-116
+115
 100
 AcDbEntity
   8
@@ -7119,9 +7119,73 @@ AcDbPolyline
  20
 292.0
   0
-LWPOLYLINE
+TEXT
   5
 96
+330
+17
+100
+AcDbEntity
+  8
+TONKAYA
+100
+AcDbText
+ 10
+310.0
+ 20
+283.0
+ 30
+0.0
+ 40
+6.5
+  1
+Исполнительная схема №3
+  7
+GOST-ITALIC
+ 11
+310.0
+ 21
+283.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+TONKAYA
+100
+AcDbText
+ 10
+160.0
+ 20
+271.0
+ 30
+0.0
+ 40
+3.5
+  1
+ПЛАН ПОМЕЩЕНИЯ
+  7
+GOST
+ 11
+160.0
+ 21
+271.0
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+98
 330
 17
 100
@@ -7153,54 +7217,6 @@ AcDbPolyline
   0
 LINE
   5
-97
-330
-17
-100
-AcDbEntity
-  8
-RAMKA
-100
-AcDbLine
- 10
-295.0
- 20
-5.0
- 30
-0.0
- 11
-295.0
- 21
-60.0
- 31
-0.0
-  0
-LINE
-  5
-98
-330
-17
-100
-AcDbEntity
-  8
-RAMKA
-100
-AcDbLine
- 10
-237.0
- 20
-35.0
- 30
-0.0
- 11
-237.0
- 21
-60.0
- 31
-0.0
-  0
-LINE
-  5
 99
 330
 17
@@ -7211,15 +7227,15 @@ RAMKA
 100
 AcDbLine
  10
-247.0
+230.0
  20
-35.0
+10.0
  30
 0.0
  11
-247.0
+295.0
  21
-60.0
+10.0
  31
 0.0
   0
@@ -7235,15 +7251,15 @@ RAMKA
 100
 AcDbLine
  10
-270.0
+230.0
  20
-35.0
+15.0
  30
 0.0
  11
-270.0
+295.0
  21
-60.0
+15.0
  31
 0.0
   0
@@ -7259,15 +7275,15 @@ RAMKA
 100
 AcDbLine
  10
-285.0
+230.0
  20
-35.0
+20.0
  30
 0.0
  11
-285.0
+295.0
  21
-60.0
+20.0
  31
 0.0
   0
@@ -7285,13 +7301,13 @@ AcDbLine
  10
 230.0
  20
-40.0
+25.0
  30
 0.0
  11
 295.0
  21
-40.0
+25.0
  31
 0.0
   0
@@ -7309,13 +7325,13 @@ AcDbLine
  10
 230.0
  20
-45.0
+30.0
  30
 0.0
  11
 295.0
  21
-45.0
+30.0
  31
 0.0
   0
@@ -7333,13 +7349,13 @@ AcDbLine
  10
 230.0
  20
-50.0
+35.0
  30
 0.0
  11
 295.0
  21
-50.0
+35.0
  31
 0.0
   0
@@ -7357,6 +7373,78 @@ AcDbLine
  10
 230.0
  20
+40.0
+ 30
+0.0
+ 11
+295.0
+ 21
+40.0
+ 31
+0.0
+  0
+LINE
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+RAMKA
+100
+AcDbLine
+ 10
+230.0
+ 20
+45.0
+ 30
+0.0
+ 11
+295.0
+ 21
+45.0
+ 31
+0.0
+  0
+LINE
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+RAMKA
+100
+AcDbLine
+ 10
+230.0
+ 20
+50.0
+ 30
+0.0
+ 11
+295.0
+ 21
+50.0
+ 31
+0.0
+  0
+LINE
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+RAMKA
+100
+AcDbLine
+ 10
+230.0
+ 20
 55.0
  30
 0.0
@@ -7367,115 +7455,7 @@ AcDbLine
  31
 0.0
   0
-TEXT
-  5
-A0
-330
-17
-100
-AcDbEntity
-  8
-TONKAYA
-100
-AcDbText
- 10
-233.5
- 20
-36.2
- 30
-0.0
- 40
-2.0
-  1
-Изм
-  7
-GOST
- 72
-1
- 11
-233.5
- 21
-36.2
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-A1
-330
-17
-100
-AcDbEntity
-  8
-TONKAYA
-100
-AcDbText
- 10
-242.0
- 20
-36.2
- 30
-0.0
- 40
-2.0
-  1
-Лист
-  7
-GOST
- 72
-1
- 11
-242.0
- 21
-36.2
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-A2
-330
-17
-100
-AcDbEntity
-  8
-TONKAYA
-100
-AcDbText
- 10
-258.5
- 20
-36.2
- 30
-0.0
- 40
-2.0
-  1
-№ докум.
-  7
-GOST
- 72
-1
- 11
-258.5
- 21
-36.2
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
+LINE
   5
 A3
 330
@@ -7483,35 +7463,23 @@ A3
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-277.5
+295.0
  20
-36.2
+20.0
  30
 0.0
- 40
-2.0
-  1
-Подп.
-  7
-GOST
- 72
-1
  11
-277.5
+415.0
  21
-36.2
+20.0
  31
 0.0
-100
-AcDbText
- 73
-2
   0
-TEXT
+LINE
   5
 A4
 330
@@ -7519,33 +7487,21 @@ A4
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-290.0
+295.0
  20
-36.2
+35.0
  30
 0.0
- 40
-2.0
-  1
-Дата
-  7
-GOST
- 72
-1
  11
-290.0
+415.0
  21
-36.2
+35.0
  31
 0.0
-100
-AcDbText
- 73
-2
   0
 LINE
   5
@@ -7559,19 +7515,19 @@ RAMKA
 100
 AcDbLine
  10
-230.0
+295.0
  20
-29.0
+50.0
  30
 0.0
  11
-295.0
+415.0
  21
-29.0
+50.0
  31
 0.0
   0
-TEXT
+LINE
   5
 A6
 330
@@ -7579,29 +7535,21 @@ A6
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-231.5
+365.0
  20
-30.8
+30.0
  30
 0.0
- 40
-2.2
-  1
-Разраб.
-  7
-GOST
  11
-231.5
+415.0
  21
-30.8
+30.0
  31
 0.0
-100
-AcDbText
   0
 LINE
   5
@@ -7615,19 +7563,19 @@ RAMKA
 100
 AcDbLine
  10
-230.0
+240.0
  20
-23.0
+35.0
  30
 0.0
  11
-295.0
+240.0
  21
-23.0
+60.0
  31
 0.0
   0
-TEXT
+LINE
   5
 A8
 330
@@ -7635,29 +7583,21 @@ A8
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-231.5
+260.0
  20
-24.8
+35.0
  30
 0.0
- 40
-2.2
-  1
-Пров.
-  7
-GOST
  11
-231.5
+260.0
  21
-24.8
+60.0
  31
 0.0
-100
-AcDbText
   0
 LINE
   5
@@ -7671,19 +7611,19 @@ RAMKA
 100
 AcDbLine
  10
-230.0
+250.0
  20
-17.0
+5.0
  30
 0.0
  11
-295.0
+250.0
  21
-17.0
+60.0
  31
 0.0
   0
-TEXT
+LINE
   5
 AA
 330
@@ -7691,29 +7631,21 @@ AA
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-231.5
+270.0
  20
-18.8
+5.0
  30
 0.0
- 40
-2.2
-  1
-Т.контр.
-  7
-GOST
  11
-231.5
+270.0
  21
-18.8
+60.0
  31
 0.0
-100
-AcDbText
   0
 LINE
   5
@@ -7727,19 +7659,19 @@ RAMKA
 100
 AcDbLine
  10
-230.0
+285.0
  20
-11.0
+5.0
  30
 0.0
  11
-295.0
+285.0
  21
-11.0
+60.0
  31
 0.0
   0
-TEXT
+LINE
   5
 AC
 330
@@ -7747,29 +7679,21 @@ AC
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-231.5
+295.0
  20
-12.8
+5.0
  30
 0.0
- 40
-2.2
-  1
-Н.контр.
-  7
-GOST
  11
-231.5
+295.0
  21
-12.8
+60.0
  31
 0.0
-100
-AcDbText
   0
 LINE
   5
@@ -7783,19 +7707,19 @@ RAMKA
 100
 AcDbLine
  10
-230.0
+365.0
  20
 5.0
  30
 0.0
  11
-295.0
+365.0
  21
-5.0
+35.0
  31
 0.0
   0
-TEXT
+LINE
   5
 AE
 330
@@ -7803,29 +7727,21 @@ AE
 100
 AcDbEntity
   8
-TONKAYA
+RAMKA
 100
-AcDbText
+AcDbLine
  10
-231.5
+380.0
  20
-6.8
+20.0
  30
 0.0
- 40
-2.2
-  1
-Утв.
-  7
-GOST
  11
-231.5
+380.0
  21
-6.8
+35.0
  31
 0.0
-100
-AcDbText
   0
 LINE
   5
@@ -7839,19 +7755,19 @@ RAMKA
 100
 AcDbLine
  10
-295.0
+395.0
  20
-45.0
+20.0
  30
 0.0
  11
-415.0
+395.0
  21
-45.0
+35.0
  31
 0.0
   0
-LINE
+TEXT
   5
 B0
 330
@@ -7859,23 +7775,35 @@ B0
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-295.0
+355.0
  20
-40.0
+52.5
  30
 0.0
+ 40
+5.0
+  1
+ИС-ПМ-03
+  7
+GOST-ITALIC
+ 72
+1
  11
-415.0
+355.0
  21
-40.0
+52.5
  31
 0.0
+100
+AcDbText
+ 73
+2
   0
-LINE
+TEXT
   5
 B1
 330
@@ -7883,23 +7811,31 @@ B1
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-295.0
+297.0
  20
-35.0
+46.5
  30
 0.0
+ 40
+2.8
+  1
+Институт экспериментальной медицины, ФГБНУ "НИИЭМ"
+  7
+GOST
  11
-415.0
+297.0
  21
-35.0
+46.5
  31
 0.0
+100
+AcDbText
   0
-LINE
+TEXT
   5
 B2
 330
@@ -7907,23 +7843,31 @@ B2
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-295.0
+297.0
  20
-25.0
+41.5
  30
 0.0
+ 40
+2.8
+  1
+г. Санкт-Петербург, ул. Академика Павлова, д. 12, литер Д
+  7
+GOST
  11
-415.0
+297.0
  21
-25.0
+41.5
  31
 0.0
+100
+AcDbText
   0
-LINE
+TEXT
   5
 B3
 330
@@ -7931,23 +7875,31 @@ B3
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-295.0
+297.0
  20
-15.0
+36.5
  30
 0.0
+ 40
+2.8
+  1
+Заказчик: ИП Гениевская О.П.
+  7
+GOST
  11
-415.0
+297.0
  21
-15.0
+36.5
  31
 0.0
+100
+AcDbText
   0
-LINE
+TEXT
   5
 B4
 330
@@ -7955,23 +7907,35 @@ B4
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-310.0
+235.0
  20
-25.0
+36.2
  30
 0.0
+ 40
+3.5
+  1
+Изм.
+  7
+GOST-ITALIC
+ 72
+1
  11
-310.0
+235.0
  21
-35.0
+36.2
  31
 0.0
+100
+AcDbText
+ 73
+2
   0
-LINE
+TEXT
   5
 B5
 330
@@ -7979,23 +7943,35 @@ B5
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-325.0
+245.0
  20
-25.0
+36.2
  30
 0.0
+ 40
+3.5
+  1
+Кол.уч.
+  7
+GOST-ITALIC
+ 72
+1
  11
-325.0
+245.0
  21
-35.0
+36.2
  31
 0.0
+100
+AcDbText
+ 73
+2
   0
-LINE
+TEXT
   5
 B6
 330
@@ -8003,23 +7979,35 @@ B6
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-345.0
+255.0
  20
-25.0
+36.2
  30
 0.0
+ 40
+3.5
+  1
+Лист
+  7
+GOST-ITALIC
+ 72
+1
  11
-345.0
+255.0
  21
-35.0
+36.2
  31
 0.0
+100
+AcDbText
+ 73
+2
   0
-LINE
+TEXT
   5
 B7
 330
@@ -8027,23 +8015,35 @@ B7
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-380.0
+265.0
  20
-25.0
+36.2
  30
 0.0
+ 40
+3.5
+  1
+№ докум.
+  7
+GOST-ITALIC
+ 72
+1
  11
-380.0
+265.0
  21
-35.0
+36.2
  31
 0.0
+100
+AcDbText
+ 73
+2
   0
-LINE
+TEXT
   5
 B8
 330
@@ -8051,21 +8051,33 @@ B8
 100
 AcDbEntity
   8
-RAMKA
+TONKAYA
 100
-AcDbLine
+AcDbText
  10
-345.0
+277.5
  20
-30.0
+36.2
  30
 0.0
+ 40
+3.5
+  1
+Подпись
+  7
+GOST-ITALIC
+ 72
+1
  11
-415.0
+277.5
  21
-30.0
+36.2
  31
 0.0
+100
+AcDbText
+ 73
+2
   0
 TEXT
   5
@@ -8079,25 +8091,29 @@ TONKAYA
 100
 AcDbText
  10
-296.5
+290.0
  20
-26.0
+36.2
  30
 0.0
  40
-2.0
+3.5
   1
-Лит.
+Дата
   7
-GOST
+GOST-ITALIC
+ 72
+1
  11
-296.5
+290.0
  21
-26.0
+36.2
  31
 0.0
 100
 AcDbText
+ 73
+2
   0
 TEXT
   5
@@ -8111,21 +8127,21 @@ TONKAYA
 100
 AcDbText
  10
-311.5
+231.0
  20
-26.0
+31.2
  30
 0.0
  40
-2.0
+2.3
   1
-Масса
+Рук. объекта
   7
-GOST
+GOST-ITALIC
  11
-311.5
+231.0
  21
-26.0
+31.2
  31
 0.0
 100
@@ -8143,19 +8159,19 @@ TONKAYA
 100
 AcDbText
  10
-326.5
+231.0
  20
 26.0
  30
 0.0
  40
-2.0
+3.5
   1
-Масштаб
+Ген. директора
   7
-GOST
+GOST-ITALIC
  11
-326.5
+231.0
  21
 26.0
  31
@@ -8175,23 +8191,23 @@ TONKAYA
 100
 AcDbText
  10
-300.0
+330.0
  20
-30.2
+26.0
  30
 0.0
  40
-3.0
+4.0
   1
-И
+ФГБНУ "НИИЭМ", СПб
   7
-GOST
+GOST-ITALIC
  72
 1
  11
-300.0
+330.0
  21
-30.2
+26.0
  31
 0.0
 100
@@ -8211,23 +8227,23 @@ TONKAYA
 100
 AcDbText
  10
-335.0
+372.5
  20
-30.2
+31.2
  30
 0.0
  40
-3.0
+3.5
   1
-1:100
+Стадия
   7
-GOST
+GOST-ITALIC
  72
 1
  11
-335.0
+372.5
  21
-30.2
+31.2
  31
 0.0
 100
@@ -8247,23 +8263,23 @@ TONKAYA
 100
 AcDbText
  10
-362.5
+387.5
  20
-30.8
+31.2
  30
 0.0
  40
-2.5
+3.5
   1
-Лист 1
+Лист
   7
-GOST
+GOST-ITALIC
  72
 1
  11
-362.5
+387.5
  21
-30.8
+31.2
  31
 0.0
 100
@@ -8283,23 +8299,23 @@ TONKAYA
 100
 AcDbText
  10
-397.5
+405.0
  20
-27.0
+31.2
  30
 0.0
  40
-2.5
+3.5
   1
-Листов 1
+Листов
   7
-GOST
+GOST-ITALIC
  72
 1
  11
-397.5
+405.0
  21
-27.0
+31.2
  31
 0.0
 100
@@ -8319,23 +8335,23 @@ TONKAYA
 100
 AcDbText
  10
-355.0
+372.5
  20
-18.0
+23.5
  30
 0.0
  40
-4.0
+4.6
   1
-ИС-ПМ-03
+ИС
   7
-GOST
+GOST-ITALIC
  72
 1
  11
-355.0
+372.5
  21
-18.0
+23.5
  31
 0.0
 100
@@ -8355,25 +8371,29 @@ TONKAYA
 100
 AcDbText
  10
-297.0
+387.5
  20
-7.0
+23.5
  30
 0.0
  40
-2.2
+4.6
   1
-Дата: 11.03.2021
+1
   7
-GOST
+GOST-ITALIC
+ 72
+1
  11
-297.0
+387.5
  21
-7.0
+23.5
  31
 0.0
 100
 AcDbText
+ 73
+2
   0
 TEXT
   5
@@ -8387,23 +8407,23 @@ TONKAYA
 100
 AcDbText
  10
-355.0
+405.0
  20
-7.0
+23.5
  30
 0.0
  40
-2.2
+4.6
   1
-Заказчик: ИП Гениевская О.П.
+1
   7
-GOST
+GOST-ITALIC
  72
 1
  11
-355.0
+405.0
  21
-7.0
+23.5
  31
 0.0
 100
@@ -8423,29 +8443,25 @@ TONKAYA
 100
 AcDbText
  10
-355.0
+297.0
  20
-49.5
+16.5
  30
 0.0
  40
 4.0
   1
-ИСПОЛНИТЕЛЬНАЯ СХЕМА
+Исполнительная схема №3
   7
-GOST
- 72
-1
+GOST-ITALIC
  11
-355.0
+297.0
  21
-49.5
+16.5
  31
 0.0
 100
 AcDbText
- 73
-2
   0
 TEXT
   5
@@ -8459,9 +8475,9 @@ TONKAYA
 100
 AcDbText
  10
-355.0
+297.0
  20
-43.5
+11.5
  30
 0.0
  40
@@ -8469,19 +8485,15 @@ AcDbText
   1
 ПЛАН ПОМЕЩЕНИЯ
   7
-GOST
- 72
-1
+GOST-ITALIC
  11
-355.0
+297.0
  21
-43.5
+11.5
  31
 0.0
 100
 AcDbText
- 73
-2
   0
 TEXT
   5
@@ -8495,69 +8507,29 @@ TONKAYA
 100
 AcDbText
  10
-355.0
+297.0
  20
-41.5
+6.5
  30
 0.0
  40
-2.5
+4.0
   1
-г. Санкт-Петербург, ул. Академика Павлова, д. 12, литер Д
+М 1:100
   7
-GOST
- 72
-1
+GOST-ITALIC
  11
-355.0
+297.0
  21
-41.5
+6.5
  31
 0.0
 100
 AcDbText
- 73
-2
   0
 TEXT
   5
 C6
-330
-17
-100
-AcDbEntity
-  8
-TONKAYA
-100
-AcDbText
- 10
-355.0
- 20
-36.5
- 30
-0.0
- 40
-2.5
-  1
-Институт экспериментальной медицины, ФГБНУ "НИИЭМ"
-  7
-GOST
- 72
-1
- 11
-355.0
- 21
-36.5
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-C7
 330
 17
 100
@@ -8589,7 +8561,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-C8
+C7
 330
 17
 100
@@ -8621,7 +8593,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-C9
+C8
 330
 17
 100
@@ -8649,7 +8621,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-CA
+C9
 330
 17
 100
@@ -8681,7 +8653,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-CB
+CA
 330
 17
 100
@@ -8709,7 +8681,7 @@ AcDbPolyline
   0
 LINE
   5
-CC
+CB
 330
 17
 100
@@ -8733,7 +8705,7 @@ AcDbLine
   0
 ARC
   5
-CD
+CC
 330
 17
 100
@@ -8759,7 +8731,7 @@ AcDbArc
   0
 LINE
   5
-CE
+CD
 330
 17
 100
@@ -8783,7 +8755,7 @@ AcDbLine
   0
 LINE
   5
-CF
+CE
 330
 17
 100
@@ -8807,7 +8779,7 @@ AcDbLine
   0
 CIRCLE
   5
-D0
+CF
 330
 17
 100
@@ -8827,7 +8799,7 @@ AcDbCircle
   0
 TEXT
   5
-D1
+D0
 330
 17
 100
@@ -8863,7 +8835,7 @@ AcDbText
   0
 CIRCLE
   5
-D2
+D1
 330
 17
 100
@@ -8883,7 +8855,7 @@ AcDbCircle
   0
 TEXT
   5
-D3
+D2
 330
 17
 100
@@ -8919,7 +8891,7 @@ AcDbText
   0
 TEXT
   5
-D4
+D3
 330
 17
 100
@@ -8955,7 +8927,7 @@ AcDbText
   0
 TEXT
   5
-D5
+D4
 330
 17
 100
@@ -8991,7 +8963,7 @@ AcDbText
   0
 TEXT
   5
-D6
+D5
 330
 17
 100
@@ -9027,7 +8999,7 @@ AcDbText
   0
 DIMENSION
   5
-D7
+D6
 330
 17
 100
@@ -9093,7 +9065,7 @@ DSTYLE
   0
 DIMENSION
   5
-E6
+E5
 330
 17
 100
@@ -9159,7 +9131,7 @@ DSTYLE
   0
 DIMENSION
   5
-F5
+F4
 330
 17
 100
@@ -9225,7 +9197,7 @@ DSTYLE
   0
 DIMENSION
   5
-106
+105
 330
 17
 100
@@ -9291,7 +9263,7 @@ DSTYLE
   0
 DIMENSION
   5
-115
+114
 330
 17
 100
@@ -10453,7 +10425,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-128
+127
   0
 DICTIONARYVAR
   5
@@ -10465,7 +10437,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-07T17:24:18.176023+00:00
+1.4.5 @ 2026-12-07T17:36:55.076167+00:00
   0
 VISUALSTYLE
   5
@@ -11169,7 +11141,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-128
+127
 330
 2D
 100
@@ -11177,7 +11149,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-07T17:24:18.182513+00:00
+1.4.5 @ 2026-12-07T17:36:55.082818+00:00
   0
 ENDSEC
   0

@@ -42,8 +42,10 @@ OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 # ---------------------------------------------------------------------------
 # Параметры оформления (ГОСТ)
 # ---------------------------------------------------------------------------
-A3_W, A3_H = 420.0, 297.0          # формат А3, мм
-FRAME_L, FRAME_M = 20.0, 5.0       # поля рамки: слева 20, остальные 5
+# Формат и поля взяты из образца «ВК армирование.sv_ — Лист1.pdf»:
+# лист А3 альбомный 420x297 мм, рамка с полями: слева 20 мм, остальные 5 мм.
+A3_W, A3_H = 420.0, 297.0
+FRAME_L, FRAME_M = 20.0, 5.0
 LW_MAIN = 60                       # 0,6 мм  (в 1/100 мм) — сплошная основная
 LW_THIN = 20                       # 0,2 мм  — сплошная тонкая
 FONT = "isocpeur.ttf"              # чертёжный шрифт
@@ -81,8 +83,12 @@ def new_document():
         doc.linetypes.add("OSEV", pattern=[35.0, 20.0, -5.0, 5.0, -5.0])
     doc.layers.get(L_OSEV).dxf.linetype = "OSEV"
 
-    # Текстовый стиль с чертёжным шрифтом isocpeur
-    doc.styles.add("GOST", font=FONT)
+    # Текстовые стили — шрифт по образцу «ВК армирование» (PDF):
+    # основной текст — ISOCPEUR, заголовки — ISOCPEUR Italic.
+    style = doc.styles.add("GOST", font=FONT)
+    style.set_extended_font_data("ISOCPEUR")
+    style_i = doc.styles.add("GOST-ITALIC", font=FONT)
+    style_i.set_extended_font_data("ISOCPEUR", italic=True)
 
     # Размерный стиль по ГОСТ: текст 3,5 над линией, стрелка 2,5,
     # вынос за размерную линию 1,3, зазор текста 0,8, без дробной части.
@@ -133,8 +139,11 @@ def axis_line(msp, p1, p2):
     msp.add_line(p1, p2, dxfattribs={"layer": L_OSEV})
 
 
-def text(msp, s, x, y, h=2.5, align=TextEntityAlignment.LEFT, layer=L_TONK):
-    t = msp.add_text(s, dxfattribs={"style": "GOST", "height": h, "layer": layer})
+def text(msp, s, x, y, h=2.5, align=TextEntityAlignment.LEFT, layer=L_TONK,
+         style="GOST"):
+    """Текст; для заголовков передаётся style=\"GOST-ITALIC\" (ISOCPEUR Italic,
+    как в образце)."""
+    t = msp.add_text(s, dxfattribs={"style": style, "height": h, "layer": layer})
     t.set_placement((x, y), align=align)
     return t
 
@@ -263,7 +272,7 @@ def sheet1():
 
     S = 1.0 / 250.0                 # масштаб плана М 1:250
 
-    text(msp, "ПЛАН КРОВЛИ (М 1:250)", 25.0, 273.0, h=5.0)
+    text(msp, "ПЛАН КРОВЛИ (М 1:250)", 25.0, 273.0, h=5.0, style="GOST-ITALIC")
 
     # План кровли: контур 84500x16500 мм, парапет толщиной 500 мм
     rx1, ry1 = 30.0, 150.0
@@ -295,14 +304,15 @@ def sheet1():
     rect(msp, nx1, ny1, nx2, ny2)
     axis_line(msp, ((nx1 + nx2) / 2, ny1 - 5.0), ((nx1 + nx2) / 2, ny2 + 5.0))
     axis_line(msp, (nx1 - 5.0, (ny1 + ny2) / 2), (nx2 + 5.0, (ny1 + ny2) / 2))
-    text(msp, "УЗЕЛ ВЕНТ. ШАХТЫ (М 1:50)", 255.0, 205.0, h=3.5)
+    text(msp, "УЗЕЛ ВЕНТ. ШАХТЫ (М 1:50)", 255.0, 205.0, h=3.5, style="GOST-ITALIC")
     lin_dim(msp, (nx1, ny1), (nx2, ny1), (273.0, 143.0), fac=50.0)
     lin_dim(msp, (nx2, ny1), (nx2, ny2), (297.0, 174.0), fac=50.0, angle=90.0)
     ang_dim(msp, (nx1, ny1), (12.0, 0.0), (0.0, 12.0),
             (nx1 + 5.0, ny1 + 5.0), (nx1 + 9.5, ny1 + 9.5))
 
     # Фрагмент кровельного пирога М 1:5 (снизу вверх)
-    text(msp, "ФРАГМЕНТ КРОВЕЛЬНОГО ПИРОГА (М 1:5)", 25.0, 133.0, h=3.5)
+    text(msp, "ФРАГМЕНТ КРОВЕЛЬНОГО ПИРОГА (М 1:5)", 25.0, 133.0, h=3.5,
+         style="GOST-ITALIC")
     sx1, sx2 = 30.0, 150.0
     layers = [
         (38.0, 88.0, "ANSI31", "7. Ж/б плита t=250 мм"),
@@ -328,7 +338,7 @@ def sheet1():
          158.0, 45.0, h=2.2)
 
     # Условные обозначения (с эскиза)
-    text(msp, "УСЛОВНЫЕ ОБОЗНАЧЕНИЯ:", 25.0, 258.0, h=3.0)
+    text(msp, "УСЛОВНЫЕ ОБОЗНАЧЕНИЯ:", 25.0, 258.0, h=3.0, style="GOST-ITALIC")
     rect(msp, 26.0, 249.5, 30.0, 253.5, layer=L_TONK)
     text(msp, "— вент. шахта 1,8x2,4 = 4,3 м2; 12 шт = 51,6 м2", 34.0, 250.5, h=2.8)
     msp.add_line((26.0, 242.0), (30.0, 246.0), dxfattribs={"layer": L_TONK})
@@ -360,7 +370,7 @@ def sheet2():
         customer="ИП Гениевская О.П.",
     )
 
-    text(msp, "РАЗРЕЗ КРЫЛЬЦА (М 1:10)", 25.0, 273.0, h=5.0)
+    text(msp, "РАЗРЕЗ КРЫЛЬЦА (М 1:10)", 25.0, 273.0, h=5.0, style="GOST-ITALIC")
 
     # Грунт (тонкая линия со штрихами)
     msp.add_line((50.0, 60.0), (405.0, 60.0), dxfattribs={"layer": L_TONK})
@@ -430,7 +440,7 @@ def sheet2():
          60.0, 126.0, h=2.2)
 
     # Виды работ (с эскиза)
-    text(msp, "ВИДЫ РАБОТ:", 60.0, 178.0, h=3.5)
+    text(msp, "ВИДЫ РАБОТ:", 60.0, 178.0, h=3.5, style="GOST-ITALIC")
     for i, s in enumerate(["1. Разборка ж/б плиты t=250 мм",
                            "2. Устройство ж/б плиты t=250 мм",
                            "3. Обмазочная гидроизоляция",
@@ -438,7 +448,7 @@ def sheet2():
         text(msp, s, 60.0, 171.0 - 6.0 * i, h=2.8)
 
     # План крыльца М 1:100 (верхний правый угол)
-    text(msp, "ПЛАН КРЫЛЬЦА (М 1:100)", 260.0, 265.0, h=3.5)
+    text(msp, "ПЛАН КРЫЛЬЦА (М 1:100)", 260.0, 265.0, h=3.5, style="GOST-ITALIC")
     rect(msp, 270.0, 250.0, 344.0, 252.5)             # стена 7400x250
     rect(msp, 295.0, 237.5, 320.0, 250.0)             # крыльцо 2500
     msp.add_line((295.0, 242.5), (320.0, 242.5), dxfattribs={"layer": L_OSNOV})
@@ -474,7 +484,7 @@ def sheet3():
         customer="ИП Гениевская О.П.",
     )
 
-    text(msp, "ПЛАН ПОМЕЩЕНИЯ (М 1:100)", 25.0, 273.0, h=5.0)
+    text(msp, "ПЛАН ПОМЕЩЕНИЯ (М 1:100)", 25.0, 273.0, h=5.0, style="GOST-ITALIC")
 
     # Стены: внутренний габарит 13700x4000, толщина стен 200 мм
     ix1, iy1, ix2, iy2 = 40.0, 120.0, 177.0, 160.0
@@ -502,7 +512,8 @@ def sheet3():
     msp.add_circle((28.0, iy2 + t / 2), 4.0, dxfattribs={"layer": L_TONK})
     text(msp, "2", 28.0, iy2 + t / 2, h=2.5, align=TextEntityAlignment.MIDDLE_CENTER)
 
-    text(msp, "КАБИНЕТ", 108.0, 146.0, h=5.0, align=TextEntityAlignment.MIDDLE_CENTER)
+    text(msp, "КАБИНЕТ", 108.0, 146.0, h=5.0, align=TextEntityAlignment.MIDDLE_CENTER,
+         style="GOST-ITALIC")
     text(msp, "S = 54,8 м2", 108.0, 138.0, h=3.5, align=TextEntityAlignment.MIDDLE_CENTER)
     text(msp, "высота помещения 4400 мм", 108.0, 131.0, h=2.5,
          align=TextEntityAlignment.MIDDLE_CENTER)

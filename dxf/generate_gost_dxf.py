@@ -545,8 +545,31 @@ def finish(doc, filename):
     print("Сохранено: %s  (аудит: %s)" % (filename, status))
 
 
+def sheet_template():
+    """Шаблон листа: рамка А3 420x297 (поля 20/5 мм), основная надпись
+    и стили ISOCPEUR/ISOCPEUR Italic — параметры взяты из образца
+    «ВК армирование.sv_ — Лист1.pdf». Геометрия схем не наносится."""
+    doc = new_document()
+    msp = doc.modelspace()
+    draw_frame(
+        msp,
+        name_lines=["ИСПОЛНИТЕЛЬНАЯ СХЕМА", "(НАИМЕНОВАНИЕ ДОКУМЕНТА)"],
+        org='(ОРГАНИЗАЦИЯ)',
+        addr="(АДРЕС ОБЪЕКТА)",
+        code="ИС-XX-XX",
+        scale_txt="1:X",
+        date_txt="XX.XX.XXXX",
+        customer="(ЗАКАЗЧИК)",
+    )
+    text(msp, "ШАБЛОН ЛИСТА А3 — рамка 420x297, поля 20/5 мм, шрифт ISOCPEUR",
+         25.0, 273.0, h=5.0, style="GOST-ITALIC")
+    finish(doc, "Шаблон_рамки_А3_ГОСТ.dxf")
+    return doc
+
+
 if __name__ == "__main__":
     sheet1()
     sheet2()
     sheet3()
-    print("Готово: 3 файла DXF (А3, ГОСТ, isocpeur).")
+    sheet_template()
+    print("Готово: 3 листа схем + шаблон рамки (А3, ГОСТ, ISOCPEUR).")
